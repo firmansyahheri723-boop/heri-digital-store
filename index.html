@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heri Digital Store</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#1e293b;
+padding:30px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+header p{
+color:#cbd5e1;
+}
+
+.info{
+margin-top:20px;
+background:#0f172a;
+padding:15px;
+border-radius:12px;
+text-align:left;
+max-width:500px;
+margin-left:auto;
+margin-right:auto;
+line-height:1.8;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.card h2{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.price{
+font-size:30px;
+font-weight:bold;
+color:#22c55e;
+margin-bottom:20px;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+background:#22c55e;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Heri Digital Store</h1>
+
+<p>Akun Premium • Produk Digital • Fast Response</p>
+
+<div class="info">
+⚡ Proses 1-10 Menit<br>
+✅ Garansi Replace<br>
+🔒 Aman & Terpercaya<br>
+💬 Order via WhatsApp
+</div>
+
+</header>
+
+<div class="container">
+
+
+
+<!-- TEMPEL PRODUK BARU DI SINI -->
+
+<div class="card">
+<h2>CapCut Sharing 7 Hari</h2>
+<div class="price">Rp8.000</div>
+<button onclick="beli('CapCut Sharing 7 Hari')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>CapCut Sharing 1 Bulan</h2>
+<div class="price">Rp11.000</div>
+<button onclick="beli('CapCut Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>CapCut Private 7 Hari</h2>
+<div class="price">Rp12.000</div>
+<button onclick="beli('CapCut Private 7 Hari')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>CapCut Private 1 Bulan</h2>
+<div class="price">Rp17.000</div>
+<button onclick="beli('CapCut Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Alight Motion Sharing 1 Bulan</h2>
+<div class="price">Rp7.000</div>
+<button onclick="beli('Alight Motion Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Alight Motion Private 1 Bulan</h2>
+<div class="price">Rp10.000</div>
+<button onclick="beli('Alight Motion Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>VSCO Android Sharing 1 Bulan</h2>
+<div class="price">Rp20.000</div>
+<button onclick="beli('VSCO Android Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>VSCO iOS Sharing 1 Bulan</h2>
+<div class="price">Rp20.000</div>
+<button onclick="beli('VSCO iOS Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Lightroom Sharing 1 Bulan</h2>
+<div class="price">Rp15.000</div>
+<button onclick="beli('Lightroom Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Lightroom Private 1 Bulan</h2>
+<div class="price">Rp25.000</div>
+<button onclick="beli('Lightroom Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Adobe Express 3 Bulan</h2>
+<div class="price">Rp25.000</div>
+<button onclick="beli('Adobe Express 3 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>DazzCam Sharing Lifetime</h2>
+<div class="price">Rp25.000</div>
+<button onclick="beli('DazzCam Sharing Lifetime')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>OldRoll Sharing Lifetime</h2>
+<div class="price">Rp25.000</div>
+<button onclick="beli('OldRoll Sharing Lifetime')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Polarr Sharing 1 Bulan</h2>
+<div class="price">Rp15.000</div>
+<button onclick="beli('Polarr Sharing 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Polarr Private 1 Bulan</h2>
+<div class="price">Rp25.000</div>
+<button onclick="beli('Polarr Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Wink Private 1 Bulan</h2>
+<div class="price">Rp10.000</div>
+<button onclick="beli('Wink Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>Wink Private 1 Tahun</h2>
+<div class="price">Rp23.000</div>
+<button onclick="beli('Wink Private 1 Tahun')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>IbisPaint Private 7 Hari</h2>
+<div class="price">Rp7.000</div>
+<button onclick="beli('IbisPaint Private 7 Hari')">Beli Sekarang</button>
+</div>
+
+<div class="card">
+<h2>IbisPaint Private 1 Bulan</h2>
+<div class="price">Rp13.000</div>
+<button onclick="beli('IbisPaint Private 1 Bulan')">Beli Sekarang</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 Heri Digital Store
+</footer>
+
+<script>
+
+function beli(produk){
+
+window.open(
+"https://wa.me/6283840813898?text=" +
+encodeURIComponent(
+"Halo Admin, saya mau beli " + produk
+),
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
